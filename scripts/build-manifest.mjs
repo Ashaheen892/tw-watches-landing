@@ -168,6 +168,19 @@ const components = [
     ],
   },
   {
+    title: "عرض الساعات (ريلز)",
+    icon: "sicon-image",
+    name: "dial-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["على المعصم", "On the wrist"], title: ["شاهدها قبل أن تطلبها", "See it before you order"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/8134891/pexels-photo-8134891.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت ٤٠ على المعصم", "Waqt 40 on the wrist"], ["سوار جلد بني", "Brown leather strap"], ["اطلب الساعة", "Order the watch"], "#fit"],
+        ["https://videos.pexels.com/video-files/11267671/11267671-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/11267671/pexels-photo-11267671.jpeg?auto=compress&cs=tinysrgb&w=600", ["الميناء عن قرب", "The dial up close"], ["زجاج سافير", "Sapphire crystal"], ["المواصفات", "Specs"], "#specs"],
+        ["https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/12095619/pexels-photo-12095619.jpeg?auto=compress&cs=tinysrgb&w=600", ["في يوم عمل", "A working day"], ["خفيفة ٨٥ غ", "Light at 85 g"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/10251165/pexels-photo-10251165.jpeg?auto=compress&cs=tinysrgb&w=600", ["نزهة المساء", "An evening walk"], ["سوار مطاط", "Rubber strap"], ["بدّل السوار", "Swap the strap"], "#straps"],
+      ] }),
+  },
+  {
     title: "أسئلة الوقت",
     icon: "sicon-help",
     name: "watch-faq",
@@ -234,6 +247,13 @@ const components = [
     }),
   },
   {
+    title: "بطاقة الخصم الذهبية (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "dial-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["دعوة خاصة", "A private invitation"], title: ["هدية مع ساعتك الأولى", "A gift with your first watch"], text: ["خصم على الساعة وسوار إضافي مجاناً عند استخدام الكود.", "Money off the watch and a free extra strap with the code."], percent: ["٢٠٠ ر.س", "SAR 200"], code: "WAQT200", note: ["على الطلبات فوق ١٠٠٠ ر.س.", "On orders over SAR 1,000."], button: ["استخدم الدعوة", "Use the invitation"], image: IMG.gift }),
+  },
+  {
     title: "فوتر الوقت",
     icon: "sicon-store",
     name: "dial-footer",
@@ -250,26 +270,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن ساعة", "Hello, I have a question about a watch"],
       waBg: "#0e0f12", waInk: "#c8a96e", topBg: "#c8a96e", topInk: "#0e0f12",
     }),
-  },
-  {
-    title: "عرض الساعات (ريلز)",
-    icon: "sicon-image",
-    name: "dial-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["على المعصم", "On the wrist"], title: ["شاهدها قبل أن تطلبها", "See it before you order"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/8134891/pexels-photo-8134891.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت ٤٠ على المعصم", "Waqt 40 on the wrist"], ["سوار جلد بني", "Brown leather strap"], ["اطلب الساعة", "Order the watch"], "#fit"],
-        ["https://videos.pexels.com/video-files/11267671/11267671-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/11267671/pexels-photo-11267671.jpeg?auto=compress&cs=tinysrgb&w=600", ["الميناء عن قرب", "The dial up close"], ["زجاج سافير", "Sapphire crystal"], ["المواصفات", "Specs"], "#specs"],
-        ["https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/12095619/pexels-photo-12095619.jpeg?auto=compress&cs=tinysrgb&w=600", ["في يوم عمل", "A working day"], ["خفيفة ٨٥ غ", "Light at 85 g"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/10251165/pexels-photo-10251165.jpeg?auto=compress&cs=tinysrgb&w=600", ["نزهة المساء", "An evening walk"], ["سوار مطاط", "Rubber strap"], ["بدّل السوار", "Swap the strap"], "#straps"],
-      ] }),
-  },
-  {
-    title: "بطاقة الخصم الذهبية (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "dial-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["دعوة خاصة", "A private invitation"], title: ["هدية مع ساعتك الأولى", "A gift with your first watch"], text: ["خصم على الساعة وسوار إضافي مجاناً عند استخدام الكود.", "Money off the watch and a free extra strap with the code."], percent: ["٢٠٠ ر.س", "SAR 200"], code: "WAQT200", note: ["على الطلبات فوق ١٠٠٠ ر.س.", "On orders over SAR 1,000."], button: ["استخدم الدعوة", "Use the invitation"], image: IMG.gift }),
   },
 ];
 

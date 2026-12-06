@@ -2306,6 +2306,283 @@
             "image": ""
         },
         {
+            "title": "عرض الساعات (ريلز)",
+            "icon": "sicon-image",
+            "name": "dial-reels",
+            "props": {
+                "min-height": "560px"
+            },
+            "fields": [
+                {
+                    "id": "kicker",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر العلوي",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "على المعصم",
+                        "en": "On the wrist"
+                    }
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "شاهدها قبل أن تطلبها",
+                        "en": "See it before you order"
+                    }
+                },
+                {
+                    "id": "text",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "icon": "sicon-paragraph",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 800,
+                    "value": {
+                        "ar": "",
+                        "en": ""
+                    }
+                },
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "required": true,
+                    "minLength": 1,
+                    "maxLength": 12,
+                    "item_label": "مقطع",
+                    "fields": [
+                        {
+                            "id": "items.video",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رابط الفيديو",
+                            "icon": "sicon-link",
+                            "multilanguage": false,
+                            "required": false,
+                            "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
+                            "minLength": 0,
+                            "maxLength": 500,
+                            "value": ""
+                        },
+                        {
+                            "id": "items.poster",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة الغلاف",
+                            "icon": "sicon-image",
+                            "required": false,
+                            "description": "المقاس المقترح 720×1280 بكسل (طولية).",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.name",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 50,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.detail",
+                            "type": "string",
+                            "format": "text",
+                            "label": "سطر صغير",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 70,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.button",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نص الزر",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 30,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.url",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رابط الزر",
+                            "icon": "sicon-link",
+                            "multilanguage": false,
+                            "required": false,
+                            "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+                            "minLength": 0,
+                            "maxLength": 500,
+                            "value": ""
+                        }
+                    ],
+                    "value": [
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/8134891/pexels-photo-8134891.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "وقت ٤٠ على المعصم",
+                                "en": "Waqt 40 on the wrist"
+                            },
+                            "items.detail": {
+                                "ar": "سوار جلد بني",
+                                "en": "Brown leather strap"
+                            },
+                            "items.button": {
+                                "ar": "اطلب الساعة",
+                                "en": "Order the watch"
+                            },
+                            "items.url": "#fit"
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/11267671/11267671-sd_360_640_30fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/11267671/pexels-photo-11267671.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "الميناء عن قرب",
+                                "en": "The dial up close"
+                            },
+                            "items.detail": {
+                                "ar": "زجاج سافير",
+                                "en": "Sapphire crystal"
+                            },
+                            "items.button": {
+                                "ar": "المواصفات",
+                                "en": "Specs"
+                            },
+                            "items.url": "#specs"
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/12095619/pexels-photo-12095619.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "في يوم عمل",
+                                "en": "A working day"
+                            },
+                            "items.detail": {
+                                "ar": "خفيفة ٨٥ غ",
+                                "en": "Light at 85 g"
+                            },
+                            "items.button": {
+                                "ar": "",
+                                "en": ""
+                            },
+                            "items.url": ""
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/10251165/pexels-photo-10251165.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "نزهة المساء",
+                                "en": "An evening walk"
+                            },
+                            "items.detail": {
+                                "ar": "سوار مطاط",
+                                "en": "Rubber strap"
+                            },
+                            "items.button": {
+                                "ar": "بدّل السوار",
+                                "en": "Swap the strap"
+                            },
+                            "items.url": "#straps"
+                        }
+                    ]
+                },
+                {
+                    "id": "bg_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون الخلفية",
+                    "icon": "sicon-format-fill",
+                    "required": false,
+                    "description": null,
+                    "value": ""
+                },
+                {
+                    "id": "color_scheme",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "source": "Manual",
+                    "label": "وضع الألوان",
+                    "icon": "sicon-list",
+                    "required": false,
+                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+                    "options": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        },
+                        {
+                            "label": "فاتح دائماً",
+                            "value": "light",
+                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+                        },
+                        {
+                            "label": "داكن دائماً",
+                            "value": "dark",
+                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ],
+                    "value": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ]
+                }
+            ],
+            "key": "2cba101c-97f1-483a-ab52-99b7e4acea22",
+            "image": ""
+        },
+        {
             "title": "أسئلة الوقت",
             "icon": "sicon-help",
             "name": "watch-faq",
@@ -3388,6 +3665,244 @@
             "image": ""
         },
         {
+            "title": "بطاقة الخصم الذهبية (نافذة الخصم)",
+            "icon": "sicon-star",
+            "name": "dial-offer",
+            "props": {
+                "min-height": "320px"
+            },
+            "fields": [
+                {
+                    "id": "kicker",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر العلوي",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "دعوة خاصة",
+                        "en": "A private invitation"
+                    }
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "هدية مع ساعتك الأولى",
+                        "en": "A gift with your first watch"
+                    }
+                },
+                {
+                    "id": "text",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "icon": "sicon-paragraph",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 800,
+                    "value": {
+                        "ar": "خصم على الساعة وسوار إضافي مجاناً عند استخدام الكود.",
+                        "en": "Money off the watch and a free extra strap with the code."
+                    }
+                },
+                {
+                    "id": "percent",
+                    "type": "string",
+                    "format": "text",
+                    "label": "الخصم بخط كبير",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 12,
+                    "value": {
+                        "ar": "٢٠٠ ر.س",
+                        "en": "SAR 200"
+                    }
+                },
+                {
+                    "id": "code",
+                    "type": "string",
+                    "format": "text",
+                    "label": "كود الخصم",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": "WAQT200"
+                },
+                {
+                    "id": "ends",
+                    "type": "string",
+                    "format": "text",
+                    "label": "ينتهي في (اختياري)",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": ""
+                },
+                {
+                    "id": "note",
+                    "type": "string",
+                    "format": "text",
+                    "label": "سطر الشروط",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 120,
+                    "value": {
+                        "ar": "على الطلبات فوق ١٠٠٠ ر.س.",
+                        "en": "On orders over SAR 1,000."
+                    }
+                },
+                {
+                    "id": "image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة (اختيارية)",
+                    "icon": "sicon-image",
+                    "required": false,
+                    "description": "المقاس المقترح 800×800 بكسل.",
+                    "value": "https://images.pexels.com/photos/5469710/pexels-photo-5469710.jpeg?auto=compress&cs=tinysrgb&w=700"
+                },
+                {
+                    "id": "button",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "استخدم الدعوة",
+                        "en": "Use the invitation"
+                    }
+                },
+                {
+                    "id": "url",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر",
+                    "icon": "sicon-link",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+                    "minLength": 0,
+                    "maxLength": 500,
+                    "value": ""
+                },
+                {
+                    "id": "of-popup",
+                    "type": "static",
+                    "format": "line"
+                },
+                {
+                    "id": "popup",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهارها كنافذة منبثقة أيضاً",
+                    "icon": "sicon-toggle-off",
+                    "required": false,
+                    "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "delay",
+                    "type": "string",
+                    "format": "text",
+                    "label": "بعد كم ثانية تظهر النافذة",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": "8"
+                },
+                {
+                    "id": "bg_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون الخلفية",
+                    "icon": "sicon-format-fill",
+                    "required": false,
+                    "description": null,
+                    "value": ""
+                },
+                {
+                    "id": "color_scheme",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "source": "Manual",
+                    "label": "وضع الألوان",
+                    "icon": "sicon-list",
+                    "required": false,
+                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+                    "options": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        },
+                        {
+                            "label": "فاتح دائماً",
+                            "value": "light",
+                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+                        },
+                        {
+                            "label": "داكن دائماً",
+                            "value": "dark",
+                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ],
+                    "value": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ]
+                }
+            ],
+            "key": "11a9422c-c3f2-4fc2-9936-207647e44f75",
+            "image": ""
+        },
+        {
             "title": "فوتر الوقت",
             "icon": "sicon-footer",
             "name": "dial-footer",
@@ -4206,521 +4721,6 @@
                 }
             ],
             "key": "89c58792-8a52-4503-a11f-548c4b18f613",
-            "image": ""
-        },
-        {
-            "title": "عرض الساعات (ريلز)",
-            "icon": "sicon-image",
-            "name": "dial-reels",
-            "props": {
-                "min-height": "560px"
-            },
-            "fields": [
-                {
-                    "id": "kicker",
-                    "type": "string",
-                    "format": "text",
-                    "label": "السطر العلوي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "على المعصم",
-                        "en": "On the wrist"
-                    }
-                },
-                {
-                    "id": "title",
-                    "type": "string",
-                    "format": "text",
-                    "label": "العنوان",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "شاهدها قبل أن تطلبها",
-                        "en": "See it before you order"
-                    }
-                },
-                {
-                    "id": "text",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "النص",
-                    "icon": "sicon-paragraph",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 800,
-                    "value": {
-                        "ar": "",
-                        "en": ""
-                    }
-                },
-                {
-                    "id": "items",
-                    "type": "collection",
-                    "format": "collection",
-                    "required": true,
-                    "minLength": 1,
-                    "maxLength": 12,
-                    "item_label": "مقطع",
-                    "fields": [
-                        {
-                            "id": "items.video",
-                            "type": "string",
-                            "format": "text",
-                            "label": "رابط الفيديو",
-                            "icon": "sicon-link",
-                            "multilanguage": false,
-                            "required": false,
-                            "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
-                            "minLength": 0,
-                            "maxLength": 500,
-                            "value": ""
-                        },
-                        {
-                            "id": "items.poster",
-                            "type": "string",
-                            "format": "image",
-                            "label": "صورة الغلاف",
-                            "icon": "sicon-image",
-                            "required": false,
-                            "description": "المقاس المقترح 720×1280 بكسل (طولية).",
-                            "value": ""
-                        },
-                        {
-                            "id": "items.name",
-                            "type": "string",
-                            "format": "text",
-                            "label": "العنوان",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 50,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.detail",
-                            "type": "string",
-                            "format": "text",
-                            "label": "سطر صغير",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 70,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.button",
-                            "type": "string",
-                            "format": "text",
-                            "label": "نص الزر",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 30,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.url",
-                            "type": "string",
-                            "format": "text",
-                            "label": "رابط الزر",
-                            "icon": "sicon-link",
-                            "multilanguage": false,
-                            "required": false,
-                            "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
-                            "minLength": 0,
-                            "maxLength": 500,
-                            "value": ""
-                        }
-                    ],
-                    "value": [
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/8134891/pexels-photo-8134891.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "وقت ٤٠ على المعصم",
-                                "en": "Waqt 40 on the wrist"
-                            },
-                            "items.detail": {
-                                "ar": "سوار جلد بني",
-                                "en": "Brown leather strap"
-                            },
-                            "items.button": {
-                                "ar": "اطلب الساعة",
-                                "en": "Order the watch"
-                            },
-                            "items.url": "#fit"
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/11267671/11267671-sd_360_640_30fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/11267671/pexels-photo-11267671.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "الميناء عن قرب",
-                                "en": "The dial up close"
-                            },
-                            "items.detail": {
-                                "ar": "زجاج سافير",
-                                "en": "Sapphire crystal"
-                            },
-                            "items.button": {
-                                "ar": "المواصفات",
-                                "en": "Specs"
-                            },
-                            "items.url": "#specs"
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/12095619/pexels-photo-12095619.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "في يوم عمل",
-                                "en": "A working day"
-                            },
-                            "items.detail": {
-                                "ar": "خفيفة ٨٥ غ",
-                                "en": "Light at 85 g"
-                            },
-                            "items.button": {
-                                "ar": "",
-                                "en": ""
-                            },
-                            "items.url": ""
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/10251165/pexels-photo-10251165.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "نزهة المساء",
-                                "en": "An evening walk"
-                            },
-                            "items.detail": {
-                                "ar": "سوار مطاط",
-                                "en": "Rubber strap"
-                            },
-                            "items.button": {
-                                "ar": "بدّل السوار",
-                                "en": "Swap the strap"
-                            },
-                            "items.url": "#straps"
-                        }
-                    ]
-                },
-                {
-                    "id": "bg_color",
-                    "type": "string",
-                    "format": "color",
-                    "inputType": "color",
-                    "label": "لون الخلفية",
-                    "icon": "sicon-format-fill",
-                    "required": false,
-                    "description": null,
-                    "value": ""
-                },
-                {
-                    "id": "color_scheme",
-                    "type": "items",
-                    "format": "dropdown-list",
-                    "source": "Manual",
-                    "label": "وضع الألوان",
-                    "icon": "sicon-list",
-                    "required": false,
-                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
-                    "options": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        },
-                        {
-                            "label": "فاتح دائماً",
-                            "value": "light",
-                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
-                        },
-                        {
-                            "label": "داكن دائماً",
-                            "value": "dark",
-                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
-                        }
-                    ],
-                    "selected": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ],
-                    "value": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ]
-                }
-            ],
-            "key": "2cba101c-97f1-483a-ab52-99b7e4acea22",
-            "image": ""
-        },
-        {
-            "title": "بطاقة الخصم الذهبية (نافذة الخصم)",
-            "icon": "sicon-star",
-            "name": "dial-offer",
-            "props": {
-                "min-height": "320px"
-            },
-            "fields": [
-                {
-                    "id": "kicker",
-                    "type": "string",
-                    "format": "text",
-                    "label": "السطر العلوي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "دعوة خاصة",
-                        "en": "A private invitation"
-                    }
-                },
-                {
-                    "id": "title",
-                    "type": "string",
-                    "format": "text",
-                    "label": "العنوان",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "هدية مع ساعتك الأولى",
-                        "en": "A gift with your first watch"
-                    }
-                },
-                {
-                    "id": "text",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "النص",
-                    "icon": "sicon-paragraph",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 800,
-                    "value": {
-                        "ar": "خصم على الساعة وسوار إضافي مجاناً عند استخدام الكود.",
-                        "en": "Money off the watch and a free extra strap with the code."
-                    }
-                },
-                {
-                    "id": "percent",
-                    "type": "string",
-                    "format": "text",
-                    "label": "الخصم بخط كبير",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 12,
-                    "value": {
-                        "ar": "٢٠٠ ر.س",
-                        "en": "SAR 200"
-                    }
-                },
-                {
-                    "id": "code",
-                    "type": "string",
-                    "format": "text",
-                    "label": "كود الخصم",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": "WAQT200"
-                },
-                {
-                    "id": "ends",
-                    "type": "string",
-                    "format": "text",
-                    "label": "ينتهي في (اختياري)",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": ""
-                },
-                {
-                    "id": "note",
-                    "type": "string",
-                    "format": "text",
-                    "label": "سطر الشروط",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 120,
-                    "value": {
-                        "ar": "على الطلبات فوق ١٠٠٠ ر.س.",
-                        "en": "On orders over SAR 1,000."
-                    }
-                },
-                {
-                    "id": "image",
-                    "type": "string",
-                    "format": "image",
-                    "label": "صورة (اختيارية)",
-                    "icon": "sicon-image",
-                    "required": false,
-                    "description": "المقاس المقترح 800×800 بكسل.",
-                    "value": "https://images.pexels.com/photos/5469710/pexels-photo-5469710.jpeg?auto=compress&cs=tinysrgb&w=700"
-                },
-                {
-                    "id": "button",
-                    "type": "string",
-                    "format": "text",
-                    "label": "نص الزر",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "استخدم الدعوة",
-                        "en": "Use the invitation"
-                    }
-                },
-                {
-                    "id": "url",
-                    "type": "string",
-                    "format": "text",
-                    "label": "رابط الزر",
-                    "icon": "sicon-link",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
-                    "minLength": 0,
-                    "maxLength": 500,
-                    "value": ""
-                },
-                {
-                    "id": "of-popup",
-                    "type": "static",
-                    "format": "line"
-                },
-                {
-                    "id": "popup",
-                    "type": "boolean",
-                    "format": "switch",
-                    "label": "إظهارها كنافذة منبثقة أيضاً",
-                    "icon": "sicon-toggle-off",
-                    "required": false,
-                    "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
-                    "value": true,
-                    "selected": true
-                },
-                {
-                    "id": "delay",
-                    "type": "string",
-                    "format": "text",
-                    "label": "بعد كم ثانية تظهر النافذة",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": "8"
-                },
-                {
-                    "id": "bg_color",
-                    "type": "string",
-                    "format": "color",
-                    "inputType": "color",
-                    "label": "لون الخلفية",
-                    "icon": "sicon-format-fill",
-                    "required": false,
-                    "description": null,
-                    "value": ""
-                },
-                {
-                    "id": "color_scheme",
-                    "type": "items",
-                    "format": "dropdown-list",
-                    "source": "Manual",
-                    "label": "وضع الألوان",
-                    "icon": "sicon-list",
-                    "required": false,
-                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
-                    "options": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        },
-                        {
-                            "label": "فاتح دائماً",
-                            "value": "light",
-                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
-                        },
-                        {
-                            "label": "داكن دائماً",
-                            "value": "dark",
-                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
-                        }
-                    ],
-                    "selected": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ],
-                    "value": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ]
-                }
-            ],
-            "key": "11a9422c-c3f2-4fc2-9936-207647e44f75",
             "image": ""
         }
     ],
