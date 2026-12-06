@@ -281,7 +281,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-watches-landing",
-  name: { ar: "مجموعة الساعات", en: "Watches" },
+  name: { ar: "مجموعة الساعات", en: "Saji Watches" },
   description: {
     ar: "صفحتا هبوط لمتاجر الساعات. وقت تعرض الساعة بوقت حقيقي ومقاس المعصم والأساور والمواصفات والحركات والنقش، وعقرب تختصر الطريق إلى السوار والنقش والآراء.",
     en: "Two landing pages for watch stores. Waqt shows the watch with a live dial, wrist fit, straps, specs, movements and engraving. Aqrab goes straight to straps, engraving and reviews.",
