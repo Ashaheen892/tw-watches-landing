@@ -3299,20 +3299,20 @@
         {
             "id": "ac86a215-3dd5-4296-b983-59c90abef771",
             "path": "templates.waqt",
-            "category_id": "",
+            "category_id": 1440241834,
             "primary_color": "#b08d57",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/waqt"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/waqt",
+            "is_default": true
         },
         {
             "id": "a8d5b021-9f97-4dc7-bc89-148e0feaf7c7",
             "path": "templates.aqrab",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#1f2a44",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/aqrab"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/aqrab",
+            "is_default": false
         }
     ]
 }
