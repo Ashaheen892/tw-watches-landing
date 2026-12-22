@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://saji-tech.com/",
+    "support_url": "https://github.com/Ashaheen892/tw-watches-landing",
     "repository": "https://github.com/Ashaheen892/tw-watches-landing",
     "features": [
         "landing-page-templates"
@@ -3301,18 +3301,18 @@
             "path": "templates.waqt",
             "category_id": 1440241834,
             "primary_color": "#b08d57",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/waqt",
-            "is_default": true
+            "thumbnail": "templates-thumbs/ac86a215-3dd5-4296-b983-59c90abef771.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/waqt"
         },
         {
             "id": "a8d5b021-9f97-4dc7-bc89-148e0feaf7c7",
             "path": "templates.aqrab",
             "category_id": 1440241834,
             "primary_color": "#1f2a44",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/aqrab",
-            "is_default": false
+            "thumbnail": "templates-thumbs/a8d5b021-9f97-4dc7-bc89-148e0feaf7c7.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/ormsyz0asjw2/aqrab"
         }
     ]
 }
