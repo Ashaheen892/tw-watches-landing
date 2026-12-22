@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(32096486, 1100),
@@ -22,23 +22,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الوقت",
-    icon: "sicon-store",
-    name: "dial-bar",
-    props: { "min-height": "80px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 112×112 بكسل، مربعة. تُقص دائرية بإطار رفيع. تظهر بحجم ٢٨×٢٨ بكسل.",
-      bars: [
-        ["ضمان سنتين على كل ساعة", "Two-year warranty on every watch", "image", "", IMG.thumb, "right"],
-        ["نقش مجاني على الغطاء الخلفي", "Free caseback engraving", "icon", "sicon-star", "", "still"],
-        ["توصيل مؤمّن خلال ٤٨ ساعة", "Insured delivery within 48 hours", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["وقت", "WAQT"], mark: ["ساعات تُلبس سنوات", "watches worn for years"],
-      links: [[["المقاس", "Fit"], "#fit"], [["السوار", "Strap"], "#straps"], [["المواصفات", "Specs"], "#specs"], [["النقش", "Engraving"], "#engrave"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط هاندجت للعناوين وفزيرمتن للنص.",
-    }),
-  },
   {
     title: "واجهة الساعة",
     icon: "sicon-image",
@@ -174,10 +157,10 @@ const components = [
     props: { "min-height": "560px" },
     fields: reelsFields({ kicker: ["على المعصم", "On the wrist"], title: ["شاهدها قبل أن تطلبها", "See it before you order"], text: ["", ""],
       items: [
-        ["https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/8134891/pexels-photo-8134891.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت ٤٠ على المعصم", "Waqt 40 on the wrist"], ["سوار جلد بني", "Brown leather strap"], ["اطلب الساعة", "Order the watch"], "#fit"],
+        ["https://videos.pexels.com/video-files/8134891/8134891-sd_506_960_25fps.mp4", "https://images.pexels.com/photos/32096486/pexels-photo-32096486.jpeg?auto=compress&cs=tinysrgb&w=1100", ["وقت ٤٠ على المعصم", "Waqt 40 on the wrist"], ["سوار جلد بني", "Brown leather strap"], ["اطلب الساعة", "Order the watch"], "#fit"],
         ["https://videos.pexels.com/video-files/11267671/11267671-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/11267671/pexels-photo-11267671.jpeg?auto=compress&cs=tinysrgb&w=600", ["الميناء عن قرب", "The dial up close"], ["زجاج سافير", "Sapphire crystal"], ["المواصفات", "Specs"], "#specs"],
-        ["https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/12095619/pexels-photo-12095619.jpeg?auto=compress&cs=tinysrgb&w=600", ["في يوم عمل", "A working day"], ["خفيفة ٨٥ غ", "Light at 85 g"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/10251165/pexels-photo-10251165.jpeg?auto=compress&cs=tinysrgb&w=600", ["نزهة المساء", "An evening walk"], ["سوار مطاط", "Rubber strap"], ["بدّل السوار", "Swap the strap"], "#straps"],
+        ["https://videos.pexels.com/video-files/12095619/12095619-sd_360_640_25fps.mp4", "https://images.pexels.com/photos/10997648/pexels-photo-10997648.jpeg?auto=compress&cs=tinysrgb&w=700", ["في يوم عمل", "A working day"], ["خفيفة ٨٥ غ", "Light at 85 g"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/10251165/10251165-sd_506_960_25fps.mp4", "https://images.pexels.com/photos/31123762/pexels-photo-31123762.jpeg?auto=compress&cs=tinysrgb&w=800", ["نزهة المساء", "An evening walk"], ["سوار مطاط", "Rubber strap"], ["بدّل السوار", "Swap the strap"], "#straps"],
       ] }),
   },
   {
@@ -253,30 +236,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["دعوة خاصة", "A private invitation"], title: ["هدية مع ساعتك الأولى", "A gift with your first watch"], text: ["خصم على الساعة وسوار إضافي مجاناً عند استخدام الكود.", "Money off the watch and a free extra strap with the code."], percent: ["٢٠٠ ر.س", "SAR 200"], code: "WAQT200", note: ["على الطلبات فوق ١٠٠٠ ر.س.", "On orders over SAR 1,000."], button: ["استخدم الدعوة", "Use the invitation"], image: IMG.gift }),
   },
-  {
-    title: "فوتر الوقت",
-    icon: "sicon-store",
-    name: "dial-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["ضمان سنتين — نقش مجاني — توصيل مؤمّن", "Two-year warranty — free engraving — insured delivery"],
-      brand: ["وقت", "WAQT"], mark: ["ساعات تُلبس سنوات", "watches worn for years"],
-      about: ["متجر سعودي لساعات اليد، نختار كل موديل بعناية ونضبطه قبل أن يصلك.", "A Saudi watch store. We choose each model with care and regulate it before it ships."],
-      payBg: "#f3f1ec", payInk: "#111111", payAccent: "#b08d57",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["المقاس", "Fit guide"], "#fit"], [["الأساور", "Straps"], "#straps"], [["النقش", "Engraving"], "#engrave"]],
-      col2: [[["المواصفات", "Specs"], "#specs"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ وقت. جميع الحقوق محفوظة.", "© 2026 WAQT. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن ساعة", "Hello, I have a question about a watch"],
-      waBg: "#0e0f12", waInk: "#c8a96e", topBg: "#c8a96e", topInk: "#0e0f12",
-    }),
-  },
 ];
 
-const tail = ["watch-stats", "watch-makers", "watch-partners", "watch-concierge", "dial-offer", "dial-footer"];
+const tail = ["watch-stats", "watch-makers", "watch-partners", "watch-concierge", "dial-offer"];
 const templates = [
-  { name: "waqt", is_default: true, primary_color: "#b08d57", order: ["dial-bar", "dial-hero", "wrist-fit", "strap-swap", "spec-sheet", "movement-tabs", "caseback-note", "owner-years", "dial-reels", "watch-faq", ...tail] },
-  { name: "aqrab", is_default: false, primary_color: "#1f2a44", order: ["dial-bar", "dial-hero", "strap-swap", "caseback-note", "owner-years", "dial-reels", "watch-faq", ...tail] },
+  { name: "waqt", is_default: true, primary_color: "#b08d57", order: ["dial-hero", "wrist-fit", "strap-swap", "spec-sheet", "movement-tabs", "caseback-note", "owner-years", "dial-reels", "watch-faq", ...tail] },
+  { name: "aqrab", is_default: false, primary_color: "#1f2a44", order: ["dial-hero", "strap-swap", "caseback-note", "owner-years", "dial-reels", "watch-faq", ...tail] },
 ];
 
 writeBundle({
